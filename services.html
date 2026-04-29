@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Services | OUYI EDUCATION</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="./index.html" aria-label="OUYI EDUCATION home">
+          <span class="brand-mark"><img src="./assets/images/ouyi-logo.png" alt="OUYI EDUCATION logo" /></span>
+          <span class="brand-copy">
+            <strong>OUYI EDUCATION</strong>
+            <span>Premium Overseas Study Services</span>
+          </span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Open navigation"
+        >
+          <span></span>
+          <span></span>
+          <span></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="./index.html" class="nav-link">Home</a>
+          <div class="nav-dropdown">
+            <button class="nav-link dropdown-toggle" type="button" aria-expanded="false" aria-controls="courses-menu">
+              Courses
+              <span class="dropdown-caret"></span>
+            </button>
+            <div class="dropdown-menu" id="courses-menu">
+              <a href="./courses.html">All Course</a>
+              <a href="./language-culture.html">Language and Culture</a>
+              <a href="./foundation-programme.html">Foundation Programme</a>
+              <a href="./marco-polo-turandot.html">Marco Polo / Turandot Programmes</a>
+            </div>
+          </div>
+          <a href="./services.html" class="nav-link active">Services</a>
+          <a href="./teams.html" class="nav-link">Teams</a>
+          <a href="./news.html" class="nav-link">News</a>
+          <a href="./contacts.html" class="nav-link">Contacts</a>
+          <a href="./resources.html" class="nav-link">Online Resources</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="page-hero compact services-hero">
+          <div>
+            <p class="eyebrow">Student Services</p>
+            <h1>Practical support around every step</h1>
+          </div>
+        </section>
+
+        <section class="services-layout">
+          <aside class="services-sidebar" aria-label="Service categories">
+            <button class="service-tab active" type="button" data-service="application">
+              University Application
+            </button>
+            <button class="service-tab" type="button" data-service="visa">Visa Application</button>
+            <button class="service-tab" type="button" data-service="accommodation">
+              Accommodation
+            </button>
+            <button class="service-tab" type="button" data-service="permit">
+              Resident Permit
+            </button>
+            <button class="service-tab" type="button" data-service="pickup">
+              Pick-Up Services
+            </button>
+          </aside>
+
+          <section class="service-detail" id="service-detail" aria-live="polite">
+            <p class="detail-kicker">Advising Detail</p>
+            <h2 id="service-title">University Application</h2>
+            <p class="detail-summary" id="service-summary">
+              Strategic guidance for shortlist development, application documents, and submission
+              planning across institutional requirements.
+            </p>
+            <div class="detail-grid">
+              <article>
+                <h3>What we support</h3>
+                <ul id="service-support-list"></ul>
+              </article>
+              <article>
+                <h3>Typical timeline</h3>
+                <p id="service-timeline"></p>
+              </article>
+            </div>
+          </section>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>OUYI EDUCATION</p>
+        <p>Professional academic pathways and student support for global learners.</p>
+      </footer>
+    </div>
+
+    <script src="./js/main.js"></script>
+    <script src="./js/services.js"></script>
+  </body>
+</html>

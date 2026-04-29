@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contacts | OUYI EDUCATION</title>
+    <link rel="stylesheet" href="./css/styles.css" />
+  </head>
+  <body>
+    <div class="site-shell">
+      <header class="site-header">
+        <a class="brand" href="./index.html" aria-label="OUYI EDUCATION home">
+          <span class="brand-mark"><img src="./assets/images/ouyi-logo.png" alt="OUYI EDUCATION logo" /></span>
+          <span class="brand-copy">
+            <strong>OUYI EDUCATION</strong>
+            <span>Premium Overseas Study Services</span>
+          </span>
+        </a>
+        <button class="nav-toggle" type="button" aria-expanded="false" aria-controls="site-nav" aria-label="Open navigation">
+          <span></span><span></span><span></span>
+        </button>
+        <nav class="site-nav" id="site-nav" aria-label="Primary">
+          <a href="./index.html" class="nav-link">Home</a>
+          <div class="nav-dropdown">
+            <button class="nav-link dropdown-toggle" type="button" aria-expanded="false" aria-controls="courses-menu">
+              Courses
+              <span class="dropdown-caret"></span>
+            </button>
+            <div class="dropdown-menu" id="courses-menu">
+              <a href="./courses.html">All Course</a>
+              <a href="./language-culture.html">Language and Culture</a>
+              <a href="./foundation-programme.html">Foundation Programme</a>
+              <a href="./marco-polo-turandot.html">Marco Polo / Turandot Programmes</a>
+            </div>
+          </div>
+          <a href="./services.html" class="nav-link">Services</a>
+          <a href="./teams.html" class="nav-link">Teams</a>
+          <a href="./news.html" class="nav-link">News</a>
+          <a href="./contacts.html" class="nav-link active">Contacts</a>
+          <a href="./resources.html" class="nav-link">Online Resources</a>
+        </nav>
+      </header>
+
+      <main>
+        <section class="page-hero compact services-hero contacts-hero">
+          <div>
+            <p class="eyebrow">Contact</p>
+            <h1>Reach the admissions and student services team for programme and relocation support.</h1>
+          </div>
+        </section>
+        <section class="contact-section">
+          <section class="contact-form-panel">
+            <h2>Send Your Enquiry</h2>
+            <form class="contact-form">
+              <label>
+                <span>Name</span>
+                <input type="text" name="name" placeholder="Your full name" />
+              </label>
+              <label>
+                <span>Age</span>
+                <input type="number" name="age" min="1" placeholder="Age" />
+              </label>
+              <div class="contact-phone-row">
+                <label>
+                  <span>International Code</span>
+                  <select name="country_code">
+                    <option value="+39">+39 Italy</option>
+                    <option value="+44">+44 UK</option>
+                    <option value="+86">+86 China</option>
+                    <option value="+1">+1 USA/Canada</option>
+                    <option value="+61">+61 Australia</option>
+                  </select>
+                </label>
+                <label>
+                  <span>Contact Number</span>
+                  <input type="tel" name="phone" placeholder="Phone number" />
+                </label>
+              </div>
+              <label>
+                <span>Email</span>
+                <input type="email" name="email" placeholder="your@email.com" />
+              </label>
+              <label>
+                <span>Title</span>
+                <select name="enquiry_title">
+                  <option>University Application</option>
+                  <option>Course of English</option>
+                  <option>Course of Italian</option>
+                  <option>Foundation Program</option>
+                  <option>Marco Paolo/Turandot Program</option>
+                  <option>Others</option>
+                </select>
+              </label>
+              <label class="contact-message">
+                <span>Details of the Message</span>
+                <textarea name="message" rows="7" placeholder="Tell us how we can support your study plan."></textarea>
+              </label>
+              <button class="button button-primary" type="submit">Send Request</button>
+            </form>
+          </section>
+
+          <aside class="contact-info-stack">
+            <section class="contact-info-card">
+              <p class="detail-kicker">General Information</p>
+              <h2>Office Information</h2>
+              <ul class="contact-info-list">
+                <li><strong>Working Hours</strong><span>Monday to Friday, 09:00 to 17:30 CET</span></li>
+                <li><strong>Contact Number</strong><span>+39 06 5555 2801</span></li>
+                <li><strong>Contact Email</strong><span>admissions@ouyieducation.com</span></li>
+                <li><strong>Address</strong><span>Via Nazionale 54, 00184 Rome, Italy</span></li>
+              </ul>
+            </section>
+            <section class="contact-map-card">
+              <p class="detail-kicker">Office Map</p>
+              <div class="contact-map-frame">
+                <iframe
+                  title="OUYI EDUCATION office location"
+                  src="https://www.google.com/maps?q=Via%20Nazionale%2054%2C%20Rome%2C%20Italy&z=15&output=embed"
+                  loading="lazy"
+                  referrerpolicy="no-referrer-when-downgrade"
+                ></iframe>
+              </div>
+            </section>
+          </aside>
+        </section>
+      </main>
+
+      <footer class="site-footer">
+        <p>OUYI EDUCATION</p>
+        <p>Professional academic pathways and student support for global learners.</p>
+      </footer>
+    </div>
+    <script src="./js/main.js"></script>
+  </body>
+</html>
